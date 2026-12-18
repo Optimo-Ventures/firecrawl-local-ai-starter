@@ -1,0 +1,31 @@
+{
+  "name": "firecrawl-local-ai-starter",
+  "version": "0.1.0",
+  "description": "Governed Firecrawl v2 + free local Ollama starter: scrape and search the live web with Firecrawl, then summarize locally with zero cloud LLM tokens. SSRF guard + SQLite credit cap. Zero npm dependencies.",
+  "type": "module",
+  "private": false,
+  "license": "MIT",
+  "author": "Joel Embry",
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "bin": {
+    "firecrawl-local-ai": "./src/cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test",
+    "credits": "node src/cli.mjs credits",
+    "scrape": "node src/cli.mjs scrape",
+    "search": "node src/cli.mjs search",
+    "research": "node src/cli.mjs research"
+  },
+  "keywords": [
+    "firecrawl",
+    "ollama",
+    "local-ai",
+    "web-scraping",
+    "ssrf",
+    "agents"
+  ],
+  "dependencies": {}
+}
